@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1787653203507,
+  "lastUpdate": 1795904405477,
   "repoUrl": "https://github.com/yuiseki/piper-plus",
   "entries": {
     "Python inference benchmark": [
@@ -48,6 +48,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "Peak Memory (en)",
             "value": 209,
+            "unit": "MB"
+          },
+          {
+            "name": "Model Size (en)",
+            "value": 37.6,
+            "unit": "MB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "41669061+ayutaz@users.noreply.github.com",
+            "name": "yousan",
+            "username": "ayutaz"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b895fc91f5bdb8f831103ae6a9e4af0070e33682",
+          "message": "fix(go): --version にインストールした版を表示する (#963)\n\n* fix(go): --version にインストールした版を表示する\n\nv0.3.0・v0.3.1 の `piper-plus --version` は、書き込まれた v0.2.0 を\n表示していた。`-X main.version` で渡された版、なければ go install が\nバイナリに記録した版を表示する。--version の bool 変数の名前が\nversion だったため、make build も -X で失敗していたので\nshowVersion に改名した。Makefile は他パッケージのタグを拾わないよう\nsrc/go/v* のタグから版を取る。\n\n* fix(go): --version の書き込みエラーを返す (errcheck)",
+          "timestamp": "2026-11-14T18:13:52+09:00",
+          "tree_id": "ef9482d11002a32b5ff610d64e5eee1716c52307",
+          "url": "https://github.com/yuiseki/piper-plus/commit/b895fc91f5bdb8f831103ae6a9e4af0070e33682"
+        },
+        "date": 1795904404969,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "RTF (en)",
+            "value": 0.0583,
+            "unit": "ratio"
+          },
+          {
+            "name": "Latency P50 (en)",
+            "value": 14.5,
+            "unit": "ms"
+          },
+          {
+            "name": "Latency P95 (en)",
+            "value": 16.7,
+            "unit": "ms"
+          },
+          {
+            "name": "Cold Start (en)",
+            "value": 1339.1,
+            "unit": "ms"
+          },
+          {
+            "name": "Peak Memory (en)",
+            "value": 226.6,
             "unit": "MB"
           },
           {
